@@ -9,5 +9,153 @@ dark gray= #333333
 
 /* GLOBAL (base) MOBILE FIRST */
 body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
     background-color: #6ab4bf;
+    color: #333333;
+    min-width: 300px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+header, nav, main, footer {
+    padding: 1rem;
+    text-align: center;
+}
+
+ header {
+    background-color: #63cae4;
+    color: #333333;
+    padding: 1rem;
+    text-align: center;
+}   
+
+header h1 {
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+nav {
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: 1.2rem;
+    background-color: #333333;
+    color: #f1f5eb;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    text-decoration: none;
+    color: #f1f5eb;
+    padding: .2rem;
+}
+
+nav a:hover {
+    background-color: #333333;
+    color: #63cae4;
+    font-weight: bold;
+}
+
+main {
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.project-image {
+    max-width: 200px;
+    max-height: 200px;
+    margin: 1rem;
+}
+
+.card-row{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.card-one {
+    background-color: #f1f5eb;
+    color: #333333;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 10px;
+}
+.card-two {
+    background-color: #f1f5eb;
+    color: #333333;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 10px;
+}
+.card-three {
+    background-color: #f1f5eb;
+    color: #333333;
+    padding: 1rem;
+    margin: 1rem;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*====MEDIA QUERY====*/
+@media screen and (min-width: 820px) {
+    body {
+        grid-template-columns: 1fr 1fr 3fr;
+    }
+
+    header {
+        grid-column: 2 / 4;
+        grid-row: 1 / 2;
+    }
+
+    nav {
+        grid-column: 1 / 2;
+        grid-row: 1 / 3;
+        text-align: left;
+        margin-right: 0rem;
+        padding-right: 1rem;
+        max-width: 200px;
+    }
+
+    main {
+        grid-column: 2 / 4;
+        grid-row: 2/ 3;
+        text-align: left;
+    }
+
+    main p {
+        text-align: center;
+    }
+
+    .greeting-image {
+        max-width: 50%;
+        max-height: 50%;
+        margin: 2rem;
+        justify-content: space-around;
+    }
+
+    .project-image {
+        max-width: 30%;
+        max-height: 30%;
+        margin: 2rem;
+        justify-content: space-around;
+    }
+    
+    footer {
+        grid-column: 1 / 4;
+        grid-row: 3 / 4;
+        text-align: center;
+    }
 }
